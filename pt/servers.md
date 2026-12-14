@@ -1,0 +1,47 @@
+# Donos de servidor
+
+[Início](README.md) | [English](../servers.md)
+
+## Criar o mundo
+
+Antes de o mundo existir, coloque no `server.properties`:
+
+```
+level-type=voxyskyblock\:voxy_skyblock
+```
+
+No modo solo, escolha o tipo de mundo **Voxy Skyblock**. O mundo normal é vazio, o Nether só gera fortalezas e bastiões, e o End mantém a ilha do dragão. Mundos criados com outro mod de skyblock não são convertidos.
+
+Para manter o mundo normal e colocar as ilhas em uma dimensão própria, use `separateDimension = true` antes da primeira ilha.
+
+Em um mundo novo o mod cria, uma única vez, uma pequena plataforma no spawn com uma placa. Ela é de blocos comuns e não é protegida pelo mod. Defina o seu spawn com `/is setspawn`.
+
+## Ilhas iniciais próprias
+
+O mod traz duas: **Clássica** e **Vazio**. Para criar as suas, como operador:
+
+1. Construa a ilha e coloque um **Marcador de Nascimento** onde os jogadores vão aparecer.
+2. Com o **Salvador de Ilhas** na mão, clique esquerdo em um canto e direito no canto oposto.
+3. Agachado, clique direito para abrir o menu e salvar.
+
+Os dois itens ficam na aba de ferramentas do criativo. As ilhas salvas vão para `config/voxyskyblock/islands/` como `.nbt` (com o conteúdo dos baús) e `.json` (nome, descrição, ordem). Com arquivos na pasta, só eles aparecem. No primeiro salvamento as duas ilhas do mod são copiadas para lá.
+
+## Proteção
+
+O mod impede que visitantes façam o que o cargo não permite. Com FTB Teams e FTB Chunks, cada ilha também vira um grupo com chunks em claim, o que acrescenta proteção contra explosões, pistões e máquinas. Os chunks da ilha contam no limite de claims do time.
+
+`/is bypass` permite que um operador atravesse as bordas.
+
+## Pagamentos
+
+Com Vault e um plugin de economia em um servidor híbrido, os preços são cobrados em dinheiro (`moneyPerUnit`). Sem eles, são pagos com o `paymentItem`.
+
+## Recompensas de missão
+
+`/is upgrade <jogador>` dá o próximo tamanho e `/is size <jogador> <blocos>` define o tamanho.
+
+## Bom saber
+
+- Faça um backup antes de adicionar o mod a um mundo importante.
+- Ilhas apagadas ou recomeçadas continuam no mundo; o espaço delas ainda não é reaproveitado.
+- Lojas, warps, geradores e banco não fazem parte do mod.

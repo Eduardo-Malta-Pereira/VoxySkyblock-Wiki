@@ -1,0 +1,47 @@
+# Server owners
+
+[Home](README.md) | [Português](pt/servers.md)
+
+## World setup
+
+Before the world is created, set this in `server.properties`:
+
+```
+level-type=voxyskyblock\:voxy_skyblock
+```
+
+In single player, pick the **Voxy Skyblock** world type. The overworld is empty, the Nether only generates fortresses and bastions, and the End keeps the dragon island. Worlds made with another skyblock mod are not converted.
+
+To keep a normal overworld and put islands in their own dimension, set `separateDimension = true` before the first island.
+
+On a new world the mod builds a small platform at spawn, once, with a sign. It is made of normal blocks and is not protected by the mod. Set your own spawn with `/is setspawn`.
+
+## Your own starting islands
+
+The mod has two: **Classic** and **Void**. To make your own, as an operator:
+
+1. Build the island and place a **Spawn Marker** where players will appear.
+2. Holding the **Island Saver**, left click one corner and right click the opposite one.
+3. Sneak and right click to open the menu and save.
+
+Both items are in the creative tools tab. Saved islands go to `config/voxyskyblock/islands/` as `.nbt` (with chest contents) and `.json` (name, description, order). When the folder has files, only those are offered. On the first save the two built in islands are copied there.
+
+## Protection
+
+The mod stops visitors from using what their rank does not allow. With FTB Teams and FTB Chunks, each island also becomes a party with claimed chunks, which adds protection against explosions, pistons and machines. Island chunks count toward the team's claim limit.
+
+`/is bypass` lets an operator cross island borders.
+
+## Payments
+
+With Vault and an economy plugin on a hybrid server, prices are charged in money (`moneyPerUnit`). Otherwise they are paid with `paymentItem`.
+
+## Quest rewards
+
+`/is upgrade <player>` gives the next island size and `/is size <player> <blocks>` sets it.
+
+## Good to know
+
+- Make a backup before adding the mod to a world you care about.
+- Deleted or restarted islands stay in the world; their space is not reused yet.
+- Shops, warps, generators and banks are not part of the mod.
