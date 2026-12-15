@@ -10,7 +10,7 @@ Before the world is created, set this in `server.properties`:
 level-type=voxyskyblock\:voxy_skyblock
 ```
 
-In single player, pick the **Voxy Skyblock** world type. The overworld is empty, the Nether only generates fortresses and bastions, and the End keeps the dragon island. Worlds made with another skyblock mod are not converted.
+In single player, pick the **Voxy Skyblock** world type. The overworld is empty, the Nether generates fortresses and bastions, and the End keeps the dragon island and generates End cities far from it. Change both lists with `netherStructures` and `endStructures` (see [Configuration](configuration.md)); only new chunks change. Worlds made with another skyblock mod are not converted.
 
 To keep a normal overworld and put islands in their own dimension, set `separateDimension = true` before the first island.
 

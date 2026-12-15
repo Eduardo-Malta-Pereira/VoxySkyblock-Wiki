@@ -10,7 +10,7 @@ Antes de o mundo existir, coloque no `server.properties`:
 level-type=voxyskyblock\:voxy_skyblock
 ```
 
-No modo solo, escolha o tipo de mundo **Voxy Skyblock**. O mundo normal é vazio, o Nether só gera fortalezas e bastiões, e o End mantém a ilha do dragão. Mundos criados com outro mod de skyblock não são convertidos.
+No modo solo, escolha o tipo de mundo **Voxy Skyblock**. O mundo normal é vazio, o Nether gera fortalezas e bastiões, e o End mantém a ilha do dragão e gera cidades do End longe dela. As duas listas mudam em `netherStructures` e `endStructures` (veja [Configuração](configuration.md)); só chunks novos mudam. Mundos criados com outro mod de skyblock não são convertidos.
 
 Para manter o mundo normal e colocar as ilhas em uma dimensão própria, use `separateDimension = true` antes da primeira ilha.
 
