@@ -26,6 +26,8 @@ O mod traz duas: **Clássica** e **Vazio**. Para criar as suas, como operador:
 
 Os dois itens ficam na aba de ferramentas do criativo. As ilhas salvas vão para `config/voxyskyblock/islands/` como `.nbt` (com o conteúdo dos baús) e `.json` (nome, descrição, ordem). Com arquivos na pasta, só eles aparecem. No primeiro salvamento as duas ilhas do mod são copiadas para lá.
 
+Se a ilha for maior que a borda inicial (`islandSize`), a borda corta a ilha e o Salvador de Ilhas avisa ao salvar. Os jogadores alcançam o resto com as melhorias de tamanho. Para dar a uma ilha a própria borda inicial, coloque `"size": 60` no `.json` dela; o `islandSize` da config é o padrão.
+
 ## Proteção
 
 O mod impede que visitantes façam o que o cargo não permite. Com FTB Teams e FTB Chunks, cada ilha também vira um grupo com chunks em claim, o que acrescenta proteção contra explosões, pistões e máquinas. Os chunks da ilha contam no limite de claims do time.

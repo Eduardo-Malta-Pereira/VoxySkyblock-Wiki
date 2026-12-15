@@ -26,6 +26,8 @@ The mod has two: **Classic** and **Void**. To make your own, as an operator:
 
 Both items are in the creative tools tab. Saved islands go to `config/voxyskyblock/islands/` as `.nbt` (with chest contents) and `.json` (name, description, order). When the folder has files, only those are offered. On the first save the two built in islands are copied there.
 
+If an island is wider than the starting border (`islandSize`), the border cuts it and the Island Saver warns you when saving. Players reach the rest with the size upgrades. To give one island its own starting border, add `"size": 60` to its `.json`; the config `islandSize` is the default.
+
 ## Protection
 
 The mod stops visitors from using what their rank does not allow. With FTB Teams and FTB Chunks, each island also becomes a party with claimed chunks, which adds protection against explosions, pistons and machines. Island chunks count toward the team's claim limit.
