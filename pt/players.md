@@ -31,10 +31,6 @@ As visitas começam **trancadas**. Também podem ficar **abertas** ou **por pedi
 
 Os preços são pagos com dinheiro do Vault em servidores híbridos, ou com um item (Estrela do Nether por padrão). Dá para pagar em partes: cada confirmação leva o que você estiver carregando.
 
-## Ajustes da ilha
-
-Monstros, propagação do fogo, explosões (desligadas por padrão), queda de folhas, gelo e neve, pisoteio de plantações, e o clima e a hora que você vê na ilha.
-
 ## Outros
 
 - **Bioma:** a primeira troca é grátis, depois cada uma custa um item (ovo do dragão por padrão).

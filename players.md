@@ -31,10 +31,6 @@ Visits start **locked**. They can also be **open** or **on request**, where the 
 
 Prices are paid with Vault money on hybrid servers, or with an item (Nether Stars by default). You can pay in parts: each confirmation takes what you are carrying.
 
-## Island settings
-
-Monsters, fire spread, explosions (off by default), leaf decay, ice and snow, crop trampling, and the weather and time you see on the island.
-
 ## Other
 
 - **Biome:** the first change is free, then each one costs an item (a Dragon Egg by default).

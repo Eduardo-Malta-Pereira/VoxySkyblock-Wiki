@@ -23,7 +23,6 @@
 | `/is admit <jogador>`, `refuse <jogador>` | Responde um pedido de visita |
 | `/is visit <jogador>` | Visita uma ilha |
 | `/is kick <jogador>`, `ban <jogador>`, `unban <jogador>` | Gerencia visitantes |
-| `/is setting <ajuste> <valor>` | Ajustes da ilha |
 | `/is biome [bioma] [confirm]` | Mostra ou troca o bioma |
 | `/is color <cor>` | indigo, lilac, blue, green, yellow, red, pink, white |
 | `/is buy`, `buy confirm` | Próximo tamanho |
@@ -31,7 +30,6 @@
 | `/is log` | Histórico da ilha |
 | `/is value`, `top` | Valor da ilha e ranking |
 
-Ajustes do `/is setting`: `mob_spawning`, `fire_spread`, `explosions`, `leaf_decay`, `ice_form`, `crop_trample` (`on` ou `off`); `weather` (`default`, `clear`, `rain`); `time` (`default`, `day`, `noon`, `sunset`, `night`).
 
 ## Operadores
 

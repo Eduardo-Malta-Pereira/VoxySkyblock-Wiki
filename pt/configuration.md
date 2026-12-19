@@ -14,7 +14,7 @@ Arquivo: `config/voxyskyblock-server.toml`.
 | `separateDimension` | false | Ilhas em uma dimensão própria |
 | `spawnPlatform` / `spawnPlatformHeight` | true / 120 | Plataforma no spawn de um mundo novo |
 | `visitorPermissions`, `trustedPermissions`, `memberPermissions`, `moderatorPermissions`, `coownerPermissions` | ver [Jogadores](players.md) | Permissões padrão de cada cargo |
-| `newIslandSettings` / `newIslandVisits` / `newIslandColor` | tudo menos explosões / locked / indigo | Como uma ilha nova começa |
+| `newIslandVisits` / `newIslandColor` | locked / indigo | Como uma ilha nova começa |
 | `flightPrice` | 8192 | Preço do voo, -1 para não vender |
 | `growthPercent` / `growthPrices` | 1, 3, 5, 10 / 1024, 2048, 4096, 8192 | Níveis de velocidade |
 | `yieldPercent` / `yieldPrices` | 1, 3, 5, 10 / 2048, 4096, 8192, 16384 | Níveis de colheita |

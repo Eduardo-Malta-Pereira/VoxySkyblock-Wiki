@@ -23,7 +23,6 @@
 | `/is admit <player>`, `refuse <player>` | Answers a visit request |
 | `/is visit <player>` | Visits an island |
 | `/is kick <player>`, `ban <player>`, `unban <player>` | Manages visitors |
-| `/is setting <setting> <value>` | Island settings |
 | `/is biome [biome] [confirm]` | Shows or changes the biome |
 | `/is color <color>` | indigo, lilac, blue, green, yellow, red, pink, white |
 | `/is buy`, `buy confirm` | Next island size |
@@ -31,7 +30,6 @@
 | `/is log` | Island history |
 | `/is value`, `top` | Island value and ranking |
 
-Settings for `/is setting`: `mob_spawning`, `fire_spread`, `explosions`, `leaf_decay`, `ice_form`, `crop_trample` (`on` or `off`); `weather` (`default`, `clear`, `rain`); `time` (`default`, `day`, `noon`, `sunset`, `night`).
 
 ## Operators
 

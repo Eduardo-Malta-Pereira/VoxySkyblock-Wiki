@@ -14,7 +14,7 @@ File: `config/voxyskyblock-server.toml`.
 | `separateDimension` | false | Islands in their own dimension |
 | `spawnPlatform` / `spawnPlatformHeight` | true / 120 | Platform at spawn of a new world |
 | `visitorPermissions`, `trustedPermissions`, `memberPermissions`, `moderatorPermissions`, `coownerPermissions` | see [Players](players.md) | Default permissions of each rank |
-| `newIslandSettings` / `newIslandVisits` / `newIslandColor` | all but explosions / locked / indigo | How a new island starts |
+| `newIslandVisits` / `newIslandColor` | locked / indigo | How a new island starts |
 | `flightPrice` | 8192 | Flight price, -1 to not sell it |
 | `growthPercent` / `growthPrices` | 1, 3, 5, 10 / 1024, 2048, 4096, 8192 | Growth speed levels |
 | `yieldPercent` / `yieldPrices` | 1, 3, 5, 10 / 2048, 4096, 8192, 16384 | Harvest levels |
