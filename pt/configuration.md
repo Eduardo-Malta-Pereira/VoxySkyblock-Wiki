@@ -7,7 +7,7 @@ Arquivo: `config/voxyskyblock-server.toml`.
 | Chave | Padrão | O que é |
 | --- | --- | --- |
 | `islandSize` | 32 | Largura inicial da ilha |
-| `upgradeSizes` / `upgradePrices` / `upgradeMoney` | 64, 96, 128, 150 / 1, 2, 3, 4 / 50000, 250000, 1000000, 4000000 | Melhorias de tamanho: tamanhos, preços em item (sem Vault) e em dinheiro (com Vault) |
+| `upgradeSizes` / `upgradePrices` / `upgradeMoney` | 64, 96, 128, 150 / 1, 2, 3, 4 / 8000, 25000, 60000, 150000 | Melhorias de tamanho: tamanhos, preços em item (sem Vault) e em dinheiro (com Vault) |
 | `islandDistance` | 512 | Distância entre ilhas. Não mude em um mundo em uso |
 | `reservedRadius` | 1024 | Área em volta do 0 0 sem ilhas |
 | `islandHeight` | 64 | Altura das ilhas novas |
@@ -15,15 +15,15 @@ Arquivo: `config/voxyskyblock-server.toml`.
 | `spawnPlatform` / `spawnPlatformHeight` | true / 120 | Plataforma no spawn de um mundo novo |
 | `visitorPermissions`, `trustedPermissions`, `memberPermissions`, `moderatorPermissions`, `coownerPermissions` | ver [Jogadores](players.md) | Permissões padrão de cada cargo |
 | `newIslandVisits` / `newIslandColor` | locked / indigo | Como uma ilha nova começa |
-| `growthPercent` / `growthMoney` | 1, 3, 5, 10 / 100000, 250000, 500000, 1000000 | Níveis de velocidade (só com Vault) |
-| `yieldPercent` / `yieldMoney` | 1, 3, 5, 10 / 200000, 500000, 1000000, 2000000 | Níveis de colheita (só com Vault) |
+| `growthPercent` / `growthMoney` | 1, 3, 5, 10 / 4000, 12000, 30000, 75000 | Níveis de velocidade (só com Vault; empty list = not sold) |
+| `yieldPercent` / `yieldMoney` | 1, 3, 5, 10 / 6000, 18000, 45000, 110000 | Níveis de colheita (só com Vault; empty list = not sold) |
 | `paymentItem` | minecraft:dragon_egg | Item que paga as melhorias de tamanho quando não há Vault |
 | `blockValues` | blocos de minério e sinalizador | Valor da ilha por bloco, `namespace:bloco=valor` |
 | `biomes` | 19 biomas da superfície | Biomas oferecidos, vazio para desligar |
 | `biomeItem` / `biomeCost` / `biomeFreeChanges` | minecraft:dragon_egg / 1 / 1 | Custo da troca de bioma |
 | `inviteSeconds` / `visitRequestSeconds` | 300 / 120 | Validade de convites e pedidos |
 | `trustOptions` / `trustDefaultMinutes` / `trustMaxMinutes` | 30, 120, 1440, 10080 / 60 / 43200 | Confiança temporária, em minutos |
-| `homeCooldown` / `visitCooldown` / `spawnCooldown` | 300 / 600 / 180 | Esperas em segundos |
+| `homeCooldown` / `visitCooldown` / `spawnCooldown` / `createCooldown` | 300 / 600 / 180 / 600 | Esperas em segundos |
 | `bypassLevel` | 2 | Nível de OP que ignora proteção e esperas |
 | `netherStructures` | minecraft:fortress, minecraft:bastion_remnant | Estruturas geradas no Nether, vazio para nenhuma |
 | `endStructures` | minecraft:end_city | Estruturas geradas no End, vazio para nenhuma |
