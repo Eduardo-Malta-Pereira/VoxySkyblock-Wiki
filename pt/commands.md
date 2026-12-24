@@ -18,7 +18,6 @@
 | `/is reset <ilha> confirm` | Dono: recomeça |
 | `/is rank <jogador> <cargo>` | Muda o cargo de um membro |
 | `/is permission <cargo> <permissão> on\|off` | Muda o que um cargo pode fazer |
-| `/is allow <cargo> add\|remove <id>` | Libera um bloco, item ou entidade (ou #tag) para um cargo, além do FTB Chunks |
 | `/is trust <jogador> [minutos]`, `untrust <jogador>` | Confiança temporária |
 | `/is lock`, `unlock`, `requests` | Visitas trancadas, abertas ou por pedido |
 | `/is admit <jogador>`, `refuse <jogador>` | Responde um pedido de visita |
@@ -27,7 +26,7 @@
 | `/is biome [bioma] [confirm]` | Mostra ou troca o bioma |
 | `/is color <cor>` | indigo, lilac, blue, green, yellow, red, pink, white |
 | `/is buy`, `buy confirm` | Próximo tamanho |
-| `/is buy flight confirm`, `buy growth confirm`, `buy yield confirm` | Outras melhorias |
+| `/is buy growth confirm`, `buy yield confirm` | Outras melhorias |
 | `/is log` | Histórico da ilha |
 | `/is value`, `top` | Valor da ilha e ranking |
 

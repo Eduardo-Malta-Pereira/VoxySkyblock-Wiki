@@ -32,13 +32,11 @@ Se a ilha for maior que a borda inicial (`islandSize`), a borda corta a ilha e o
 
 A proteção das ilhas vem só do FTB Chunks e do FTB Teams: cada ilha vira um grupo com chunks em claim, o que cobre também explosões, pistões e máquinas. Os chunks da ilha contam no limite de claims do time. Sem o FTB, o mod não protege nada.
 
-Os donos das ilhas podem liberar blocos, itens ou entidades por id (ou `#tag`) para um cargo, mesmo dentro da claim, no menu em **Usos liberados** ou com `/is allow <cargo> add|remove <id>`. Placas vêm liberadas para visitantes, para as placas de loja de plugins funcionarem (`newIslandVisitorAllowed`).
-
 `/is bypass` permite que um operador atravesse as bordas.
 
 ## Pagamentos
 
-Com Vault e um plugin de economia em um servidor híbrido, os preços são cobrados em dinheiro (`upgradeMoney`, `flightMoney`, `growthMoney`, `yieldMoney`). Sem eles, são pagos com o `paymentItem` (`upgradePrices`, `flightPrice` e assim por diante). Cada melhoria pode ser desligada com `sizeUpgradesEnabled`, `flightEnabled`, `growthEnabled` e `yieldEnabled`.
+Com Vault e um plugin de economia em um servidor híbrido, as melhorias são cobradas em dinheiro (`upgradeMoney`, `growthMoney`, `yieldMoney`). As melhorias de velocidade e colheita só são vendidas com Vault. Sem ele, só a de tamanho é vendida, paga com o `paymentItem` (um ovo de dragão por padrão, e `upgradePrices` para as quantidades). O mod não vende voo na ilha; use um plugin para isso.
 
 ## Recompensas de missão
 

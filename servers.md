@@ -32,13 +32,11 @@ If an island is wider than the starting border (`islandSize`), the border cuts i
 
 Island protection comes only from FTB Chunks and FTB Teams: each island becomes a party with claimed chunks, which also covers explosions, pistons and machines. Island chunks count toward the team's claim limit. Without FTB the mod protects nothing.
 
-Island owners can allow blocks, items or entities by id (or `#tag`) to a rank, even inside the claim, in the menu under **Allowed uses** or with `/is allow <rank> add|remove <id>`. Signs are allowed for visitors by default, so shop signs from plugins work (`newIslandVisitorAllowed`).
-
 `/is bypass` lets an operator cross island borders.
 
 ## Payments
 
-With Vault and an economy plugin on a hybrid server, prices are charged in money (`upgradeMoney`, `flightMoney`, `growthMoney`, `yieldMoney`). Otherwise they are paid with `paymentItem` (`upgradePrices`, `flightPrice` and so on). Each upgrade can be turned off with `sizeUpgradesEnabled`, `flightEnabled`, `growthEnabled` and `yieldEnabled`.
+With Vault and an economy plugin on a hybrid server, upgrades are charged in money (`upgradeMoney`, `growthMoney`, `yieldMoney`). The speed and harvest upgrades are only sold with Vault. Without it, only the size upgrade is sold, paid with `paymentItem` (a dragon egg by default, `upgradePrices` for the amounts). The mod does not sell island flight; use a plugin for that.
 
 ## Quest rewards
 

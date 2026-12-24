@@ -25,11 +25,10 @@ As visitas começam **trancadas**. Também podem ficar **abertas** ou **por pedi
 | Melhoria | Padrão |
 | --- | --- |
 | Tamanho da ilha | 32, depois 64, 96, 128 e 150 blocos |
-| Voo na própria ilha | uma compra |
 | Velocidade das plantações | 1%, 3%, 5% e 10% |
 | Colheita | 1%, 3%, 5% e 10% |
 
-Os preços são pagos com dinheiro do Vault em servidores híbridos, ou com um item (Estrela do Nether por padrão). Dá para pagar em partes: cada confirmação leva o que você estiver carregando.
+As melhorias de velocidade e colheita precisam de uma economia Vault e são pagas em dinheiro. O tamanho da ilha é pago em dinheiro com Vault, ou com um ovo de dragão sem ele. Você pode pagar em partes: cada confirmação leva o que você estiver carregando.
 
 ## Outros
 

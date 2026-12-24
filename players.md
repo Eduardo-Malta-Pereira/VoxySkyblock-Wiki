@@ -25,11 +25,10 @@ Visits start **locked**. They can also be **open** or **on request**, where the 
 | Upgrade | Default |
 | --- | --- |
 | Island size | 32, then 64, 96, 128 and 150 blocks |
-| Flight on your island | one purchase |
 | Crop growth speed | 1%, 3%, 5% and 10% |
 | Harvest | 1%, 3%, 5% and 10% |
 
-Prices are paid with Vault money on hybrid servers, or with an item (Nether Stars by default). You can pay in parts: each confirmation takes what you are carrying.
+The speed and harvest upgrades need a Vault economy and are paid in money. Island size is paid in money with Vault, or with a dragon egg without it. You can pay in parts: each confirmation takes what you are carrying.
 
 ## Other
 
