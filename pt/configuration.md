@@ -25,10 +25,11 @@ Arquivo: `config/voxyskyblock-server.toml`.
 | `trustOptions` / `trustDefaultMinutes` / `trustMaxMinutes` | 30, 120, 1440, 10080 / 60 / 43200 | Confiança temporária, em minutos |
 | `homeCooldown` / `visitCooldown` / `spawnCooldown` / `createCooldown` | 300 / 600 / 180 / 600 | Esperas em segundos |
 | `bypassLevel` | 2 | Nível de OP que ignora proteção e esperas |
+| `overworldStructures` | (vazio) | Estruturas geradas no overworld, fora da ilha inicial, vazio para nenhuma |
 | `netherStructures` | minecraft:fortress, minecraft:bastion_remnant | Estruturas geradas no Nether, vazio para nenhuma |
 | `endStructures` | minecraft:end_city | Estruturas geradas no End, vazio para nenhuma |
 | `voidRescue` | true | Leva de volta à ilha quem cai no vazio |
-| `resetCooldownHours` / `clearInventoryOnReset` | 24 / false | Recomeçar a ilha |
+| `resetCooldownHours` / `clearInventoryOnReset` | -1 / false | Recomeçar a ilha |
 | `clearInventoryOnDelete` | false | Esvazia o inventário dos membros quando a ilha é apagada |
 | `teamNameLength` / `valueCooldown` / `saverMaxWidth` | 24 / 60 / 128 | Nome do time, espera do valor, largura no Salvador de Ilhas |
 

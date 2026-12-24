@@ -25,10 +25,11 @@ File: `config/voxyskyblock-server.toml`.
 | `trustOptions` / `trustDefaultMinutes` / `trustMaxMinutes` | 30, 120, 1440, 10080 / 60 / 43200 | Temporary trust, in minutes |
 | `homeCooldown` / `visitCooldown` / `spawnCooldown` / `createCooldown` | 300 / 600 / 180 / 600 | Cooldowns in seconds |
 | `bypassLevel` | 2 | Operator level that ignores protection and cooldowns |
+| `overworldStructures` | (empty) | Structures generated in the overworld outside the starting island, empty for none |
 | `netherStructures` | minecraft:fortress, minecraft:bastion_remnant | Structures generated in the Nether, empty for none |
 | `endStructures` | minecraft:end_city | Structures generated in the End, empty for none |
 | `voidRescue` | true | Takes players who fall into the void back to the island |
-| `resetCooldownHours` / `clearInventoryOnReset` | 24 / false | Starting over |
+| `resetCooldownHours` / `clearInventoryOnReset` | -1 / false | Starting over |
 | `clearInventoryOnDelete` | false | Empties members' inventories when an island is deleted |
 | `teamNameLength` / `valueCooldown` / `saverMaxWidth` | 24 / 60 / 128 | Team name length, value count wait, Island Saver width |
 
