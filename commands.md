@@ -38,6 +38,6 @@
 | `/is upgrade <player>` | Gives the next island size |
 | `/is size <player> <blocks>` | Sets the island size |
 | `/is setspawn` | Sets the server spawn |
-| `/is bypass` | Crosses island borders |
+| `/is bypass` | Crosses island borders; also switches the FTB Chunks bypass |
 | `/is log <player>` | Another island's history |
 | `/is template list`, `save <id> [name]`, `delete <id>` | Starting islands |

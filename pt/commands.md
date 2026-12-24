@@ -38,6 +38,6 @@
 | `/is upgrade <jogador>` | Dá o próximo tamanho |
 | `/is size <jogador> <blocos>` | Define o tamanho |
 | `/is setspawn` | Define o spawn do servidor |
-| `/is bypass` | Atravessa as bordas |
+| `/is bypass` | Atravessa as bordas; também liga o bypass do FTB Chunks |
 | `/is log <jogador>` | Histórico de outra ilha |
 | `/is template list`, `save <id> [nome]`, `delete <id>` | Ilhas iniciais |
