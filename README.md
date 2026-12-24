@@ -11,4 +11,4 @@ Skyblock islands with visible borders, teams, protection, upgrades and visitors,
 
 ## Recommended mods
 
-The mod works on its own. **FTB Chunks** and **FTB Teams** are recommended: islands are claimed automatically and get much stronger protection. With **Botany Pots**, the speed and harvest upgrades also work on the pots.
+The mod works on its own. **FTB Chunks** and **FTB Teams** are recommended: islands are claimed automatically and get all their protection from FTB. With **Botany Pots**, the speed and harvest upgrades also work on the pots.

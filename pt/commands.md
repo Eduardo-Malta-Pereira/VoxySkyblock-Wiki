@@ -18,6 +18,7 @@
 | `/is reset <ilha> confirm` | Dono: recomeça |
 | `/is rank <jogador> <cargo>` | Muda o cargo de um membro |
 | `/is permission <cargo> <permissão> on\|off` | Muda o que um cargo pode fazer |
+| `/is allow <cargo> add\|remove <id>` | Libera um bloco, item ou entidade (ou #tag) para um cargo, além do FTB Chunks |
 | `/is trust <jogador> [minutos]`, `untrust <jogador>` | Confiança temporária |
 | `/is lock`, `unlock`, `requests` | Visitas trancadas, abertas ou por pedido |
 | `/is admit <jogador>`, `refuse <jogador>` | Responde um pedido de visita |

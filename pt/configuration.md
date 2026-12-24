@@ -7,7 +7,7 @@ Arquivo: `config/voxyskyblock-server.toml`.
 | Chave | Padrão | O que é |
 | --- | --- | --- |
 | `islandSize` | 32 | Largura inicial da ilha |
-| `upgradeSizes` / `upgradePrices` | 64, 96, 128, 150 / 1024, 4096, 16384, 32768 | Melhorias de tamanho |
+| `upgradeSizes` / `upgradePrices` / `upgradeMoney` | 64, 96, 128, 150 / 16, 48, 128, 256 / 50000, 250000, 1000000, 4000000 | Melhorias de tamanho: tamanhos, preços em item (sem Vault) e em dinheiro (com Vault) |
 | `islandDistance` | 512 | Distância entre ilhas. Não mude em um mundo em uso |
 | `reservedRadius` | 1024 | Área em volta do 0 0 sem ilhas |
 | `islandHeight` | 64 | Altura das ilhas novas |
@@ -15,10 +15,12 @@ Arquivo: `config/voxyskyblock-server.toml`.
 | `spawnPlatform` / `spawnPlatformHeight` | true / 120 | Plataforma no spawn de um mundo novo |
 | `visitorPermissions`, `trustedPermissions`, `memberPermissions`, `moderatorPermissions`, `coownerPermissions` | ver [Jogadores](players.md) | Permissões padrão de cada cargo |
 | `newIslandVisits` / `newIslandColor` | locked / indigo | Como uma ilha nova começa |
-| `flightPrice` | 8192 | Preço do voo, -1 para não vender |
-| `growthPercent` / `growthPrices` | 1, 3, 5, 10 / 1024, 2048, 4096, 8192 | Níveis de velocidade |
-| `yieldPercent` / `yieldPrices` | 1, 3, 5, 10 / 2048, 4096, 8192, 16384 | Níveis de colheita |
-| `paymentItem` / `moneyPerUnit` | minecraft:nether_star / 1 | Item usado sem Vault; dinheiro por unidade com Vault |
+| `flightPrice` / `flightMoney` | 64 / 5000000 | Preço do voo em item e em dinheiro |
+| `sizeUpgradesEnabled`, `flightEnabled`, `growthEnabled`, `yieldEnabled` | true | Liga ou desliga a venda de cada melhoria |
+| `newIslandVisitorAllowed` | #minecraft:all_signs | O que visitantes podem usar numa ilha nova (precisa do FTB Chunks) |
+| `growthPercent` / `growthPrices` / `growthMoney` | 1, 3, 5, 10 / 16, 32, 64, 128 / 100000, 250000, 500000, 1000000 | Níveis de velocidade |
+| `yieldPercent` / `yieldPrices` / `yieldMoney` | 1, 3, 5, 10 / 32, 64, 128, 256 / 200000, 500000, 1000000, 2000000 | Níveis de colheita |
+| `paymentItem` | minecraft:nether_star | Item usado para pagar quando não há Vault |
 | `blockValues` | blocos de minério e sinalizador | Valor da ilha por bloco, `namespace:bloco=valor` |
 | `biomes` | 19 biomas da superfície | Biomas oferecidos, vazio para desligar |
 | `biomeItem` / `biomeCost` / `biomeFreeChanges` | minecraft:dragon_egg / 1 / 1 | Custo da troca de bioma |

@@ -11,4 +11,4 @@ Ilhas de skyblock com bordas visíveis, times, proteção, melhorias e visitante
 
 ## Mods recomendados
 
-O mod funciona sozinho. **FTB Chunks** e **FTB Teams** são recomendados: as ilhas ganham claims automáticos e uma proteção bem mais forte. Com **Botany Pots**, as melhorias de velocidade e colheita também valem nos vasos.
+O mod funciona sozinho. **FTB Chunks** e **FTB Teams** são recomendados: as ilhas ganham claims automáticos e toda a proteção vem do FTB. Com **Botany Pots**, as melhorias de velocidade e colheita também valem nos vasos.

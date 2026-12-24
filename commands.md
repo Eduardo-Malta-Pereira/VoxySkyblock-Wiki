@@ -18,6 +18,7 @@
 | `/is reset <island> confirm` | Owner: starts over |
 | `/is rank <player> <rank>` | Changes a member's rank |
 | `/is permission <rank> <permission> on\|off` | Changes what a rank can do |
+| `/is allow <rank> add\|remove <id>` | Allows a block, item or entity (or #tag) to a rank, on top of FTB Chunks |
 | `/is trust <player> [minutes]`, `untrust <player>` | Temporary trust |
 | `/is lock`, `unlock`, `requests` | Visits locked, open or on request |
 | `/is admit <player>`, `refuse <player>` | Answers a visit request |
