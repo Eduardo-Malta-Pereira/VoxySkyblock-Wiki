@@ -30,7 +30,7 @@ Se a ilha for maior que a borda inicial (`islandSize`), a borda corta a ilha e o
 
 ## Proteção
 
-A proteção das ilhas vem só do FTB Chunks e do FTB Teams: cada ilha vira um grupo com chunks em claim, o que cobre também explosões, pistões e máquinas. Os chunks da ilha contam no limite de claims do time. Sem o FTB, o mod não protege nada.
+A proteção das ilhas vem só do Voxy Claims: cada ilha vira um grupo com chunks em claim, o que cobre também explosões, pistões e máquinas. Os membros da ilha são os membros do grupo, os amigos de confiança viram aliados e os claims ignoram o limite de claims. Sem o Voxy Claims, o mod não protege nada. FTB Chunks e FTB Teams não são mais usados.
 
 `/is bypass` permite que um operador atravesse as bordas.
 
