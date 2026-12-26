@@ -30,7 +30,7 @@ If an island is wider than the starting border (`islandSize`), the border cuts i
 
 ## Protection
 
-Island protection comes only from Voxy Claims: each island becomes a group with claimed chunks, which also covers explosions, pistons and machines. Island members are the group members, trusted friends become allies, and the claims ignore the claim limit. Without Voxy Claims the mod protects nothing. FTB Chunks and FTB Teams are no longer used.
+Island protection comes only from Voxy Claims: each island becomes a group with claimed chunks, which also covers explosions, pistons and machines. Island members are the group members, trusted friends become allies, and the claims ignore the claim limit and reach one chunk beyond the border. Without Voxy Claims the mod protects nothing. FTB Chunks and FTB Teams are no longer used.
 
 `/is bypass` lets an operator cross island borders.
 
