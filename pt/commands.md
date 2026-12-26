@@ -38,6 +38,6 @@
 | `/is upgrade <jogador>` | Dá o próximo tamanho |
 | `/is size <jogador> <blocos>` | Define o tamanho |
 | `/is setspawn` | Define o spawn do servidor |
-| `/is bypass` | Atravessa as bordas; também liga o bypass do Voxy Claims |
+| `/is bypass` | Atravessa as bordas; ligado ao bypass do Voxy Claims: os dois mudam juntos, e o do Claims pode ficar ligado sozinho |
 | `/is log <jogador>` | Histórico de outra ilha |
 | `/is template list`, `save <id> [nome]`, `delete <id>` | Ilhas iniciais |

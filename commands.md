@@ -38,6 +38,6 @@
 | `/is upgrade <player>` | Gives the next island size |
 | `/is size <player> <blocks>` | Sets the island size |
 | `/is setspawn` | Sets the server spawn |
-| `/is bypass` | Crosses island borders; also switches the Voxy Claims bypass |
+| `/is bypass` | Crosses island borders; tied to the Voxy Claims bypass: both switch together, and the Claims bypass can be on alone |
 | `/is log <player>` | Another island's history |
 | `/is template list`, `save <id> [name]`, `delete <id>` | Starting islands |
