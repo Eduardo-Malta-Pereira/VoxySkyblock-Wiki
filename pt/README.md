@@ -1,4 +1,8 @@
-# Wiki do Voxy Skyblock
+# 🔵 Wiki do Voxy Skyblock
+
+[![NeoForge](https://img.shields.io/badge/NeoForge-1.21.1-6366F1)](https://neoforged.net)
+[![Mod](https://img.shields.io/badge/mod-Voxy%20Skyblock-6366F1)](https://github.com/Eduardo-Malta-Pereira/VoxySkyblock-Wiki)
+[![Discord](https://img.shields.io/badge/Discord-Entrar-6366F1?logo=discord&logoColor=white)](https://discord.gg/EMpZCNNq29)
 
 [English](../README.md) | **Português**
 
